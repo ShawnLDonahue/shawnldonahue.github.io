@@ -5,7 +5,7 @@ categories: [Projects, Vibe Coding, Learning Tools]
 tags: [Vibe Coding, crossfit, hiit, emom, JavaScript, Gamification]
 author: Shawn
 pin: true
-image: assets/img/title_images/Project_VibeRSZ.jpeg
+image: assets/img/title_images/Project_Vibe_ Code. Diligently.png
 ---
 # Network Deception Environment Using OpenCanary
 
